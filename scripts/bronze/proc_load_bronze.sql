@@ -34,21 +34,20 @@ BEGIN
 
 	BEGIN TRY
 	
-		PRINT '=============';
-		PRINT 'LOADING FILES';
-		PRINT '=============';
+		PRINT '===================================================';
+		PRINT '					LOADING FILES';
+		PRINT '===================================================';
 		PRINT ''
 
 		-- CRM files
 
 
-		PRINT '-----------------'
-		PRINT 'LOADING CRM FILES'
-		PRINT '-----------------'
+		PRINT '---------------------------------------------------'
+		PRINT '				  LOADING CRM FILES'
+		PRINT '---------------------------------------------------'
 		PRINT ''
 
 		-- TABLE bronze.crm_cust_info
-		PRINT '---------------------------------------------------'
 		-- First we truncate 
 		PRINT 'Truncating table: bronze.crm_cust_info'
 		TRUNCATE TABLE bronze.crm_cust_info
@@ -115,21 +114,18 @@ BEGIN
 		PRINT ''
 		PRINT '>> Loading time: ' + CAST(DATEDIFF(second, @start_time, @end_time) AS NVARCHAR(50)) + ' seconds';
 		PRINT ''
-		PRINT '---------------------------------------------------'
-
 
 
 		-- ERP files
 
 
 		PRINT ''
-		PRINT '-----------------'
-		PRINT 'LOADING ERP FILES'
-		PRINT '-----------------'
+		PRINT '---------------------------------------------------'
+		PRINT '				  LOADING ERP FILES'
+		PRINT '---------------------------------------------------'
 		PRINT ''
 
 		-- TABLE bronze.erp_cust_az12
-		PRINT '---------------------------------------------------'
 		PRINT 'Truncating table: bronze.erp_cust_az12'
 		TRUNCATE TABLE bronze.erp_cust_az12
 	
